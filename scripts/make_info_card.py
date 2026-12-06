@@ -14,10 +14,10 @@ from pathlib import Path
 
 TITLE = "ansika@github"
 CONTENT = [
-    ("\U0001F4BC Role", ["AI Developer & Backend Engineer", "LLMs · RAG · System Design"]),
-    ("\u26A1 Now", ["AI Developer Intern @ Tryneu Global Solutions", "Backend Developer @ One Tappe", "Frontend Developer @ Open Source Connect", "Founder's Office Intern @ NexFellow"]),
-    ("\U0001F6E0 Stack", ["React · Next.js · Node.js", "FastAPI · Python · MongoDB", "System Design (LLD/HLD)"]),
-    ("\U0001F3C6 Wins", ["3x Hackathon Winner", "AIdeastorm '26 · Luminix '26 · Hackhazards '26"]),
+    ("\U0001F4BC Role", ["AI & Full-Stack Developer", "GDG CIT Lead (Web Dev & DevOps)"]),
+    ("\u26A1 Now", ["Technical Team Lead @ GDG on Campus CIT", "AI Developer Intern @ Tryneu Global (TechVruk)", "PW Campus Ambassador @ Physics Wallah", "Project Admin @ Open Source Connect"]),
+    ("\U0001F6E0 Stack", ["React · Next.js · Node.js", "FastAPI · Python · MongoDB", "System Design · DevOps · CI/CD"]),
+    ("\U0001F3C6 Wins", ["5x Hackathon Winner", "AIdeastorm '26 · Luminix '26 · Build The AI '26", "Hackhazards '26 Top 100 · TechVruk Top 10"]),
     ("\U0001F393 Education", ["B.E. ISE, CIT Bengaluru '28"]),
 ]
 ACCENT = "#39d353"
@@ -28,7 +28,7 @@ BG_COLOR = "#0d1117"
 BORDER_COLOR = "#30363d"
 FONT_FAMILY = "'JetBrains Mono', Consolas, monospace"
 
-WIDTH = 540
+WIDTH = 580
 LEFT_MARGIN = 30
 VALUE_X = 190
 BLOCK_GAP = 14

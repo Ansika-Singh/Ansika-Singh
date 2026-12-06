@@ -22,7 +22,8 @@ LINES = [
     ("OK",   "module: ai-ml-integration", "llms \u00b7 rag pipelines \u00b7 model apis"),
     ("RUN",  "compiling ambition: full-stack \u2192 ai/ml engineer", 88),
     ("RUN",  "problem solving: dsa \u00b7 leetcode", 50),
-    ("OK",   "hackathons indexed", "3 podium finishes"),
+    ("OK",   "hackathons indexed", "5x hackathon winner"),
+    ("OK",   "campus leadership", "GDG on Campus CIT Web Dev & DevOps Lead \u00b7 PW Ambassador"),
     ("OK",   "open-source", "Social Winter of Code contributor \u00b7 Open Source Connect India project admin"),
     ("DONE", "status", "shipping"),
 ]
